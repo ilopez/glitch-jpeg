@@ -1,0 +1,6 @@
+// Static site: Cloudflare serves dist/ as-is, no Worker code.
+{
+  "name": "glitch-jpeg",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist" }
+}

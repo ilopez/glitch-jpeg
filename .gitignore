@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.wrangler/
+render-all/
+
+# Showcase pieces are personal: deployed to the website from this machine, never committed.
+public/showcase/
